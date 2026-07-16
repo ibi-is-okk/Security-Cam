@@ -1,0 +1,12 @@
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore compilation remnants (in case they regenerate)
+build/
+dist/
+*.spec
+app.exe
+
+# Ignore your personal database of faces and photos
+my_faces/
