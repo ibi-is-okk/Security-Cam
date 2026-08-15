@@ -1,14 +1,10 @@
-# 🛡️ CamLock Security System
-
-[![Platform](https://img.shields.io/badge/platform-Windows-blue.svg)](https://microsoft.com)
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+#  CamLock Security System
 
 An automated physical security desktop application that uses your webcam to monitor your PC. If an unrecognized person sits in front of your computer for more than 5 consecutive frames, the application leverages native Windows APIs to lock your workstation instantly.
 
 ---
 
-## 🚀 Quick Download & Install (For Regular Users)
+##  Quick Download & Install (For Regular Users)
 
 If you just want to use the application without dealing with Python or VS Code, you can download our pre-compiled installer:
 
@@ -19,7 +15,7 @@ If you just want to use the application without dealing with Python or VS Code, 
 
 ---
 
-## 💻 Developer Guide (Running from Source)
+##  Developer Guide (Running from Source)
 
 If you want to clone this repository, tweak the code, or run it locally, follow these steps:
 
